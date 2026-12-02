@@ -2,10 +2,10 @@ package main
 
 import "fmt"
 
-func helloWorld() {
-    fmt.Println("Hello World")
+func helloWorld(nama string) {
+    fmt.Println("Hello " + nama)
 }
 
 func main() {
-    helloWorld()
+    helloWorld("Rafka")
 }
